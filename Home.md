@@ -124,6 +124,11 @@ conjugate layer.
 - Sensor for mouth, for sweat? Combined with thermometer?
 - Optic sensor, like Echo Labs? Need to research possibility.
 
+### Best Hormones to Track for Fitness
+- High estrogen makes us spare glycogen uses for fuel, especially during high-intensity exercise) and increases the amount of fat we use for fuel. Eat fewer carbs then, eat higher carbs later to avoid feeling tired.
+
+- High progesterone delays our sweat response and turns up our core temperature, amps up our sodium loss, and increases muscle breakdown. Your progesterone is high today, so don't risk sunstroke, drink extra electrolytes, and be sure to get enough protein.
+
 ### Tracking for Health
 Women are not tiny men. Your best nutrition, your training, your energy levels, and your performance are affected by your hormone levels. You need a "set it and forget it" approach that makes it easy to get your life on track, and then just let it run. With TrackYourHormones, you always know what your body is doing.
 
