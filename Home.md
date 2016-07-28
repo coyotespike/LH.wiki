@@ -117,8 +117,9 @@ eliminates the possibility of splashing - that is, the possibility that bodily
 fluids could reach the test area without having first passed through the gold
 conjugate layer.
 
-Smart fabric for pants?
-Implanted sensor?
-Stick-on paper patch?
-Sensor for vagina?
-Sensor for mouth, for sweat? Combined with thermometer?
+- Smart fabric for pants?
+- Implanted sensor?
+- Stick-on paper patch?
+- Sensor for vagina?
+- Sensor for mouth, for sweat? Combined with thermometer?
+- Optic sensor, like Echo Labs? Need to research possibility.
