@@ -1,0 +1,13 @@
+<http://cargocollective.com/allisonrowe/Simi>
+<http://www.allisonmrowe.com/AllisonRowe_Portfolio.pdf>
+The closest thing so far.
+Estrogen, progesterone, LH, FSH.
+
+Wants to use a paper-based saliva assay.
+
+<https://techcrunch.com/2013/04/01/duofertility/>
+
+<https://www.technologyreview.com/s/417117/using-printed-nanocircuits-to-sense-hormones/>
+
+- <http://www.ovulationpads.info/>
+- <http://www.fertile-focus.com/saliva-ovulation-predictor.html>
