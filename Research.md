@@ -84,3 +84,5 @@ may increase the chance of pregnancy.
 
 - [“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
 - [Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+
+- [Optics detect antibodies and human hormones] (http://digital.csic.es/bitstream/10261/28001/1/GetPDFServlet.pdf)
