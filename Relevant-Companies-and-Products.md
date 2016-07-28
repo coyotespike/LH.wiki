@@ -15,6 +15,8 @@ Wants to use a paper-based saliva assay.
 
 - Cue.me
 - Avawomen.com
+
+- [Rollup of different sensors] (http://www.azosensors.com/article.aspx?ArticleID=38)
 - <http://tempdrop.xyz>
 - <https://www.eightsleep.com>
 - <http://www.nasa.gov/feature/langley/sensor-technology-could-revolutionize-what-you-sleep-on>
