@@ -132,7 +132,7 @@ Temperature monitors "predict" ovulation by extrapolating from past ovulations. 
 
 By contrast, a direct measurement of hormones will yield a "true prediction" of ovulation. After an LH surge, the woman certainly will ovulate!
 
-Second, if the extrapolation does fail - that is, the prediction made on the basis of BBT isn't accurate - the couple then has to begin to look at the causes, and that means looking at hormone levels. Are LH and FSH at normal levels, has estrogen risen, and so on.
+Second, if the extrapolation does fail - that is, the prediction made on the basis of BBT isn't accurate - the couple then has to begin to look at the causes, and that means looking at hormone levels. Are LH and FSH at normal levels, has estrogen risen, and so on. Some couples will need to consider whether the man's sperm levels are high enough, or whether the fallopian tubes should be checked - the more information you have about hormone levels, the faster you can figure out what to do. Time is important for many couples!
 
 Third, because many factors affect temperature, using temperature as a proxy for ovulatory hormones requires filtering out a lot of biological noise. This is probably why DuoFertility takes 20000 readings per day, and then runs sophisticated algorithms on the data: it takes a lot of data to work with such a noisy system. Perhaps that is one reason their product costs $800, or GBP 500.
 
