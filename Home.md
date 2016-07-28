@@ -105,11 +105,8 @@ Saliva.
 Will nanotech enable us to create a hormone sensor, which is
 permanent/stable/reusable?
 
-
-
 Why gold conjugate?
 Any other metal conjugate?
-
 
 Hypothesis: using this as a patch will not work, but will lead to false
 positives instead. However, one should be able to dab it at the sweat, and in a
