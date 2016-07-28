@@ -18,14 +18,14 @@ LH surge.
 "These data are the first demonstration of skin containing LH/hCG receptors and
 would suggest that LH and hCG may regulate skin functions."
 
-[Prediction of ovulation](http://www.ncbi.nlm.nih.gov/pubmed/6761388)
-[Ovulation detection in the human.](http://www.ncbi.nlm.nih.gov/pubmed/6821195)
-[Localization of sex steroid receptors in human skin](http://www.hh.um.es/pdf/Vol_19/19_2/Pelletier-19-629-636-2004.pdf)
-[“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
-[“Natural Family Planning Indicators of Ovulation. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3322540>.](//select/items/0_P8MCZ92P)
-[“Luteinizing Hormone/human Chorionic Gonadotrophin Receptors in Various Epidermal Structures. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/10583046>.](//select/items/0_QCCUW4SK)
-[“Sexual Hormones in Human Skin. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/17326004>.](//select/items/0_A2MEPHA9)
-["The Biological Actions of Estrogens on Skin. - PubMed - NCBI." Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/12473056>.](//select/items/0_X2DN9WX5)
+- [Prediction of ovulation](http://www.ncbi.nlm.nih.gov/pubmed/6761388)
+- [Ovulation detection in the human.](http://www.ncbi.nlm.nih.gov/pubmed/6821195)
+- [Localization of sex steroid receptors in human skin](http://www.hh.um.es/pdf/Vol_19/19_2/Pelletier-19-629-636-2004.pdf)
+- [“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
+- [“Natural Family Planning Indicators of Ovulation. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3322540>.](//select/items/0_P8MCZ92P)
+- [“Luteinizing Hormone/human Chorionic Gonadotrophin Receptors in Various Epidermal Structures. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/10583046>.](//select/items/0_QCCUW4SK)
+- [“Sexual Hormones in Human Skin. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/17326004>.](//select/items/0_A2MEPHA9)
+- ["The Biological Actions of Estrogens on Skin. - PubMed - NCBI." Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/12473056>.](//select/items/0_X2DN9WX5)
 
 Produced by gonadotropic cells in the anterior lobe of the pituitary gland.
 The pituitary gland is located on the underside of the brain.
