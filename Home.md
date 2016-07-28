@@ -48,12 +48,6 @@ biologically, and technologies to detect them.
 LH: where in the body to detect, and other tests to use. Blood monitor? Other
 skin device? 
 
-Competitors
-Cue.me
-Avawomen.com
-<http://tempdrop.xyz>
-<https://www.eightsleep.com>
-<http://www.nasa.gov/feature/langley/sensor-technology-could-revolutionize-what-you-sleep-on>
 
 Bookface
 Tim Ward
@@ -92,8 +86,7 @@ fertile-quality and whether it contains LH.
 Is it merely a proxy to measure estrogen? Or can estrogen level serve as a proxy
 for cervical fluid?
 
-[“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
-[Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+
 
 Spinnbarkeit and fern test (estrogen, sodium chloride).
 
