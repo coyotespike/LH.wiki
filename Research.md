@@ -27,6 +27,7 @@ would suggest that LH and hCG may regulate skin functions."
 - [“Sexual Hormones in Human Skin. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/17326004>.](//select/items/0_A2MEPHA9)
 - ["The Biological Actions of Estrogens on Skin. - PubMed - NCBI." Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/12473056>.](//select/items/0_X2DN9WX5)
 
+## Background Info on LH
 Produced by gonadotropic cells in the anterior lobe of the pituitary gland.
 The pituitary gland is located on the underside of the brain.
 An LH surge occcurs about day 14 of a 28-day cycle.
@@ -63,29 +64,28 @@ E3G is produced when estrogen breaks down, accumulating in urine around the time
 of ovulation and causing the cervical mucus to become thin and slippery. This
 may increase the chance of pregnancy.
 
-[Composition and Properties of Human Cervical Mucus](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf)
-[“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
+- [Composition and Properties of Human Cervical Mucus](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf)
+- [“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
 [“jcinvest00340-0032.pdf.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf>.](//select/items/0_IU87F52W)
-[Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
+- [Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
 
-[Type E and Type G cervical fluids](https://books.google.com/books?id=0fAkBAAAQBAJ&pg=PA52&lpg=PA52&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=235ug2hEaK&sig=vil3mULvkbzKF2sgggCaicRvEns&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgvMAU#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+- [Type E and Type G cervical fluids](https://books.google.com/books?id=0fAkBAAAQBAJ&pg=PA52&lpg=PA52&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=235ug2hEaK&sig=vil3mULvkbzKF2sgggCaicRvEns&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgvMAU#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
 
-<http://www.ovulationpads.info/>
-<http://www.fertile-focus.com/saliva-ovulation-predictor.html>
+- <http://www.ovulationpads.info/>
+- <http://www.fertile-focus.com/saliva-ovulation-predictor.html>
 
-[“{Salivary LH as an Ovulation Indicator: Comparison between Salivary LH, Serum LH and Ultrasonic Findings}. - PubMed - NCBI.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3319762>.](//select/items/0_VSCCK7FQ)
+- [“{Salivary LH as an Ovulation Indicator: Comparison between Salivary LH, Serum LH and Ultrasonic Findings}. - PubMed - NCBI.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3319762>.](//select/items/0_VSCCK7FQ)
 
-[“Measurement of LH in Saliva: A New Approach to Ovulation Detection. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/419010>.](//select/items/0_UQR4N9HB)
+- [“Measurement of LH in Saliva: A New Approach to Ovulation Detection. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/419010>.](//select/items/0_UQR4N9HB)
 
-[“New Nanoscale Biosensor for Detection of Luteinizing Hormone in Small Ruminants to Determine Optimum Breeding Time - LINCOLN UNIVERSITY.” Accessed July 26, 2016. <http://www.reeis.usda.gov/web/crisprojectpages/0223922-new-nanoscale-biosensor-for-detection-of-luteinizing-hormone-in-small-ruminants-to-determine-optimum-breeding-time.html>.](//select/items/0_AKC4F5MI)
+- [“New Nanoscale Biosensor for Detection of Luteinizing Hormone in Small Ruminants to Determine Optimum Breeding Time - LINCOLN UNIVERSITY.” Accessed July 26, 2016. <http://www.reeis.usda.gov/web/crisprojectpages/0223922-new-nanoscale-biosensor-for-detection-of-luteinizing-hormone-in-small-ruminants-to-determine-optimum-breeding-time.html>.](//select/items/0_AKC4F5MI)
 
 <https://www.technologyreview.com/s/417117/using-printed-nanocircuits-to-sense-hormones/>
 
-[“A Nanosensor Platform for Direct Detection of a Cancer Biomarker in Blood.” Accessed July 27, 2016. <http://www.nanowerk.com/spotlight/spotid=20257.php>.](//select/items/0_2I5VMS77)
-[“Transport across Artificial Membranes–an Analytical Perspective - Springer.” Accessed July 27, 2016. <http://link.springer.com/article/10.1007%2Fs00216-006-0305-9#/page-1>.](//select/items/0_72NMW3UZ)
-[Nanotech LH sensor, but looks just like an inconvenient chemical test](https://www.umes.edu/cms300uploadedFiles/Nanotech.pdf)
-
-[“Saliva-Based Biosensors: Noninvasive Monitoring Tool for Clinical Diagnostics.” Accessed July 27, 2016. <http://www.hindawi.com/journals/bmri/2014/962903/>.](//select/items/0_TTDIGUZ6)
+- [“A Nanosensor Platform for Direct Detection of a Cancer Biomarker in Blood.” Accessed July 27, 2016. <http://www.nanowerk.com/spotlight/spotid=20257.php>.](//select/items/0_2I5VMS77)
+- [“Transport across Artificial Membranes–an Analytical Perspective - Springer.” Accessed July 27, 2016. <http://link.springer.com/article/10.1007%2Fs00216-006-0305-9#/page-1>.](//select/items/0_72NMW3UZ)
+- [Nanotech LH sensor, but looks just like an inconvenient chemical test](https://www.umes.edu/cms300uploadedFiles/Nanotech.pdf)
+- [“Saliva-Based Biosensors: Noninvasive Monitoring Tool for Clinical Diagnostics.” Accessed July 27, 2016. <http://www.hindawi.com/journals/bmri/2014/962903/>.](//select/items/0_TTDIGUZ6)
 
 <http://cargocollective.com/allisonrowe/Simi>
 <http://www.allisonmrowe.com/AllisonRowe_Portfolio.pdf>
@@ -96,5 +96,5 @@ Wants to use a paper-based saliva assay.
 
 <https://techcrunch.com/2013/04/01/duofertility/>
 
-[“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
-[Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+- [“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
+- [Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
