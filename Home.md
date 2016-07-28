@@ -123,3 +123,13 @@ conjugate layer.
 - Sensor for vagina?
 - Sensor for mouth, for sweat? Combined with thermometer?
 - Optic sensor, like Echo Labs? Need to research possibility.
+
+
+### Why measure hormones directly, rather than temperature?
+Temperature monitors "predict" ovulation by extrapolating from past ovulations. However, the pre-ovulatory phase is the most variable part of a woman's cycle. It can stretch or shrink in response to stress. The ovulatory phase, by contrast, is relatively fixed.
+
+Therefore, a direct measurement of hormones will yield a "true prediction" of ovulation. After an LH surge, the woman will ovulate.
+
+Second, because many factors affect temperature, using temperature as a proxy for ovulatory hormones requires filtering out a lot of biological noise. This is probably why DuoFertility takes 20000 readings per day, and then runs sophisticated algorithms on the data: it takes a lot of data to work with such a noisy system. Perhaps that is one reason their product costs $800, or GBP 500.
+
+Measuring hormones directly allows for both prediction and extrapolation. For instance, extrapolating the way temperature monitors do allows the user to know when to start having sex, a few days before ovulation occurs. Then, predicting using direct hormone measurement confirms that ovulation has started, and tells the user to keep having sex!
