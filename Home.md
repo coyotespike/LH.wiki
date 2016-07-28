@@ -1,3 +1,8 @@
+### Next Steps
+- Research more sensors and methods
+- Research more about fitness and hormes (i.e. ROAR)
+- Determine few best hormones to track
+- Enhance idea maze with taxonomy of competitors
 
 ### Best Hormones to Track for Fitness
 - High estrogen makes us spare glycogen uses for fuel, especially during high-intensity exercise) and increases the amount of fat we use for fuel. Eat fewer carbs then, eat higher carbs later to avoid feeling tired.
