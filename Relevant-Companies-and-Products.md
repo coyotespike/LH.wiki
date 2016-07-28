@@ -11,3 +11,10 @@ Wants to use a paper-based saliva assay.
 
 - <http://www.ovulationpads.info/>
 - <http://www.fertile-focus.com/saliva-ovulation-predictor.html>
+
+
+Cue.me
+Avawomen.com
+<http://tempdrop.xyz>
+<https://www.eightsleep.com>
+<http://www.nasa.gov/feature/langley/sensor-technology-could-revolutionize-what-you-sleep-on>
