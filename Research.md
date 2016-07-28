@@ -1,16 +1,3 @@
-## Reasons we think the LH surge may affect human skin<a id="orgheadline111"></a>
-
-### The skin has LH receptors<a id="orgheadline108"></a>
-
-[“Luteinizing Hormone/human Chorionic Gonadotrophin Receptors in Various Epidermal Structures. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/10583046>.](//select/items/0_QCCUW4SK)
-
-### The skin behaves differently during the luteal phase<a id="orgheadline109"></a>
-
-Rhiannon: adult acne outbreaks usually occur in the luteal phase, following the
-LH surge.
-
-### Perspiratory system is part of your excretory system, and we know LH is detectable in urine.<a id="orgheadline110"></a>
-
 ## Hormones and Fluids
 
 [Human skin contains luteinizing hormone/chorionic gonadotropin receptors](http://www.ncbi.nlm.nih.gov/pubmed/8675605)
@@ -32,6 +19,39 @@ would suggest that LH and hCG may regulate skin functions."
 - [Type E and Type G cervical fluids](https://books.google.com/books?id=0fAkBAAAQBAJ&pg=PA52&lpg=PA52&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=235ug2hEaK&sig=vil3mULvkbzKF2sgggCaicRvEns&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgvMAU#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
 
 - [“{Salivary LH as an Ovulation Indicator: Comparison between Salivary LH, Serum LH and Ultrasonic Findings}. - PubMed - NCBI.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3319762>.](//select/items/0_VSCCK7FQ)
+
+
+## Testing Methods and Sensors
+- [“Measurement of LH in Saliva: A New Approach to Ovulation Detection. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/419010>.](//select/items/0_UQR4N9HB)
+
+- [Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
+
+- [“New Nanoscale Biosensor for Detection of Luteinizing Hormone in Small Ruminants to Determine Optimum Breeding Time - LINCOLN UNIVERSITY.” Accessed July 26, 2016. <http://www.reeis.usda.gov/web/crisprojectpages/0223922-new-nanoscale-biosensor-for-detection-of-luteinizing-hormone-in-small-ruminants-to-determine-optimum-breeding-time.html>.](//select/items/0_AKC4F5MI)
+
+- [“A Nanosensor Platform for Direct Detection of a Cancer Biomarker in Blood.” Accessed July 27, 2016. <http://www.nanowerk.com/spotlight/spotid=20257.php>.](//select/items/0_2I5VMS77)
+- [“Transport across Artificial Membranes–an Analytical Perspective - Springer.” Accessed July 27, 2016. <http://link.springer.com/article/10.1007%2Fs00216-006-0305-9#/page-1>.](//select/items/0_72NMW3UZ)
+- [Nanotech LH sensor, but looks just like an inconvenient chemical test](https://www.umes.edu/cms300uploadedFiles/Nanotech.pdf)
+- [“Saliva-Based Biosensors: Noninvasive Monitoring Tool for Clinical Diagnostics.” Accessed July 27, 2016. <http://www.hindawi.com/journals/bmri/2014/962903/>.](//select/items/0_TTDIGUZ6)
+
+- [“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
+- [Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+
+- [Optics detect antibodies and human hormones] (http://digital.csic.es/bitstream/10261/28001/1/GetPDFServlet.pdf)
+
+- [2003, Microfluidic Chip for Continuous Monitoring of Hormone Secretion from Live Cells Using an Electrophoresis-Based Immunoassay] (http://pubs.acs.org/doi/abs/10.1021/ac0346813)
+
+## Reasons we think the LH surge may affect human skin<a id="orgheadline111"></a>
+
+#### The skin has LH receptors<a id="orgheadline108"></a>
+
+[“Luteinizing Hormone/human Chorionic Gonadotrophin Receptors in Various Epidermal Structures. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/10583046>.](//select/items/0_QCCUW4SK)
+
+#### The skin behaves differently during the luteal phase<a id="orgheadline109"></a>
+
+Rhiannon: adult acne outbreaks usually occur in the luteal phase, following the
+LH surge.
+
+#### Perspiratory system is part of your excretory system, and we know LH is detectable in urine.<a id="orgheadline110"></a>
 
 ## Background Info on LH
 Produced by gonadotropic cells in the anterior lobe of the pituitary gland.
@@ -69,22 +89,3 @@ The LH surge triggers the completion of meiosis I of the egg, and its release
 E3G is produced when estrogen breaks down, accumulating in urine around the time
 of ovulation and causing the cervical mucus to become thin and slippery. This
 may increase the chance of pregnancy.
-
-## Testing Methods and Sensors
-- [“Measurement of LH in Saliva: A New Approach to Ovulation Detection. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/419010>.](//select/items/0_UQR4N9HB)
-
-- [Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
-
-- [“New Nanoscale Biosensor for Detection of Luteinizing Hormone in Small Ruminants to Determine Optimum Breeding Time - LINCOLN UNIVERSITY.” Accessed July 26, 2016. <http://www.reeis.usda.gov/web/crisprojectpages/0223922-new-nanoscale-biosensor-for-detection-of-luteinizing-hormone-in-small-ruminants-to-determine-optimum-breeding-time.html>.](//select/items/0_AKC4F5MI)
-
-- [“A Nanosensor Platform for Direct Detection of a Cancer Biomarker in Blood.” Accessed July 27, 2016. <http://www.nanowerk.com/spotlight/spotid=20257.php>.](//select/items/0_2I5VMS77)
-- [“Transport across Artificial Membranes–an Analytical Perspective - Springer.” Accessed July 27, 2016. <http://link.springer.com/article/10.1007%2Fs00216-006-0305-9#/page-1>.](//select/items/0_72NMW3UZ)
-- [Nanotech LH sensor, but looks just like an inconvenient chemical test](https://www.umes.edu/cms300uploadedFiles/Nanotech.pdf)
-- [“Saliva-Based Biosensors: Noninvasive Monitoring Tool for Clinical Diagnostics.” Accessed July 27, 2016. <http://www.hindawi.com/journals/bmri/2014/962903/>.](//select/items/0_TTDIGUZ6)
-
-- [“Cervical Mucus: Present State of Knowledge. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/502220>.](//select/items/0_7TSGCT97)
-- [Content of cervical mucus](https://books.google.com/books?id=KZ95AAAAQBAJ&pg=PA213&lpg=PA213&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=f0IZ6TBHyO&sig=rQiPNT_nLshi-Fj3XcokI2D3Vz0&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgrMAQ#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
-
-- [Optics detect antibodies and human hormones] (http://digital.csic.es/bitstream/10261/28001/1/GetPDFServlet.pdf)
-
-- [2003, Microfluidic Chip for Continuous Monitoring of Hormone Secretion from Live Cells Using an Electrophoresis-Based Immunoassay] (http://pubs.acs.org/doi/abs/10.1021/ac0346813)
