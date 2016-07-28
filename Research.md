@@ -11,7 +11,7 @@ LH surge.
 
 ### Perspiratory system is part of your excretory system, and we know LH is detectable in urine.<a id="orgheadline110"></a>
 
-## Other<a id="orgheadline112"></a>
+## Hormones and Fluids
 
 [Human skin contains luteinizing hormone/chorionic gonadotropin receptors](http://www.ncbi.nlm.nih.gov/pubmed/8675605)
 
@@ -26,6 +26,12 @@ would suggest that LH and hCG may regulate skin functions."
 - [“Luteinizing Hormone/human Chorionic Gonadotrophin Receptors in Various Epidermal Structures. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/10583046>.](//select/items/0_QCCUW4SK)
 - [“Sexual Hormones in Human Skin. - PubMed - NCBI.” Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/17326004>.](//select/items/0_A2MEPHA9)
 - ["The Biological Actions of Estrogens on Skin. - PubMed - NCBI." Accessed July 21, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/12473056>.](//select/items/0_X2DN9WX5)
+- [Composition and Properties of Human Cervical Mucus](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf)
+- [“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
+[“jcinvest00340-0032.pdf.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf>.](//select/items/0_IU87F52W)
+- [Type E and Type G cervical fluids](https://books.google.com/books?id=0fAkBAAAQBAJ&pg=PA52&lpg=PA52&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=235ug2hEaK&sig=vil3mULvkbzKF2sgggCaicRvEns&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgvMAU#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
+
+- [“{Salivary LH as an Ovulation Indicator: Comparison between Salivary LH, Serum LH and Ultrasonic Findings}. - PubMed - NCBI.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3319762>.](//select/items/0_VSCCK7FQ)
 
 ## Background Info on LH
 Produced by gonadotropic cells in the anterior lobe of the pituitary gland.
@@ -64,16 +70,10 @@ E3G is produced when estrogen breaks down, accumulating in urine around the time
 of ovulation and causing the cervical mucus to become thin and slippery. This
 may increase the chance of pregnancy.
 
-- [Composition and Properties of Human Cervical Mucus](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf)
-- [“Cervical Mucus Peroxidase Is a Reliable Indicator for Ovulation in Humans. - PubMed - NCBI.” Accessed July 20, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/6325254>.](//select/items/0_PF5HJWBD)
-[“jcinvest00340-0032.pdf.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pmc/articles/PMC293380/pdf/jcinvest00340-0032.pdf>.](//select/items/0_IU87F52W)
-- [Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
-
-- [Type E and Type G cervical fluids](https://books.google.com/books?id=0fAkBAAAQBAJ&pg=PA52&lpg=PA52&dq=cervical+mucus+percentage+moisture+content&source=bl&ots=235ug2hEaK&sig=vil3mULvkbzKF2sgggCaicRvEns&hl=en&sa=X&ved=0ahUKEwjPk4G-wJHOAhXD8YMKHWy8BGg4ChDoAQgvMAU#v=onepage&q=cervical%20mucus%20percentage%20moisture%20content&f=false)
-
-- [“{Salivary LH as an Ovulation Indicator: Comparison between Salivary LH, Serum LH and Ultrasonic Findings}. - PubMed - NCBI.” Accessed July 26, 2016. <http://www.ncbi.nlm.nih.gov/pubmed/3319762>.](//select/items/0_VSCCK7FQ)
-
+## Testing Methods and Sensors
 - [“Measurement of LH in Saliva: A New Approach to Ovulation Detection. | POPLINE.org.” Accessed July 26, 2016. <http://www.popline.org/node/419010>.](//select/items/0_UQR4N9HB)
+
+- [Enzyme Immunoassay for the Quantitative Determination of LH](http://www.mpbio.com/includes/technical/LH%20ELISA,%2007BC1031.pdf)
 
 - [“New Nanoscale Biosensor for Detection of Luteinizing Hormone in Small Ruminants to Determine Optimum Breeding Time - LINCOLN UNIVERSITY.” Accessed July 26, 2016. <http://www.reeis.usda.gov/web/crisprojectpages/0223922-new-nanoscale-biosensor-for-detection-of-luteinizing-hormone-in-small-ruminants-to-determine-optimum-breeding-time.html>.](//select/items/0_AKC4F5MI)
 
