@@ -124,12 +124,16 @@ conjugate layer.
 - Sensor for mouth, for sweat? Combined with thermometer?
 - Optic sensor, like Echo Labs? Need to research possibility.
 
+### Tracking for Health
+Women are not tiny men. Your best nutrition, your training, your energy levels, and your performance are affected by your hormone levels. You need a "set it and forget it" approach that makes it easy to get your life on track, and then just let it run. With TrackYourHormones, you always know what your body is doing.
 
 ### Why measure hormones directly, rather than temperature?
-Temperature monitors "predict" ovulation by extrapolating from past ovulations. However, the pre-ovulatory phase is the most variable part of a woman's cycle. It can stretch or shrink in response to stress. The ovulatory phase, by contrast, is relatively fixed.
+Temperature monitors "predict" ovulation by extrapolating from past ovulations. However, the pre-ovulatory phase is the most variable part of a woman's cycle. It can stretch or shrink in response to stress. The ovulatory phase is relatively fixed. Therefore, extrapolations, however accurate, will come up short occasionally.
 
-Therefore, a direct measurement of hormones will yield a "true prediction" of ovulation. After an LH surge, the woman will ovulate.
+By contrast, a direct measurement of hormones will yield a "true prediction" of ovulation. After an LH surge, the woman certainly will ovulate!
 
-Second, because many factors affect temperature, using temperature as a proxy for ovulatory hormones requires filtering out a lot of biological noise. This is probably why DuoFertility takes 20000 readings per day, and then runs sophisticated algorithms on the data: it takes a lot of data to work with such a noisy system. Perhaps that is one reason their product costs $800, or GBP 500.
+Second, if the extrapolation does fail - that is, the prediction made on the basis of BBT isn't accurate - the couple then has to begin to look at the causes, and that means looking at hormone levels. Are LH and FSH at normal levels, has estrogen risen, and so on.
+
+Third, because many factors affect temperature, using temperature as a proxy for ovulatory hormones requires filtering out a lot of biological noise. This is probably why DuoFertility takes 20000 readings per day, and then runs sophisticated algorithms on the data: it takes a lot of data to work with such a noisy system. Perhaps that is one reason their product costs $800, or GBP 500.
 
 Measuring hormones directly allows for both prediction and extrapolation. For instance, extrapolating the way temperature monitors do allows the user to know when to start having sex, a few days before ovulation occurs. Then, predicting using direct hormone measurement confirms that ovulation has started, and tells the user to keep having sex!
