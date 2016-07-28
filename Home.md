@@ -1,6 +1,6 @@
 ### Next Steps
 - Research more sensors and methods
-- Research more about fitness and hormes (i.e. ROAR)
+- Research more about fitness and hormones (i.e. ROAR)
 - Determine few best hormones to track
 - Enhance idea maze with taxonomy of competitors
 
